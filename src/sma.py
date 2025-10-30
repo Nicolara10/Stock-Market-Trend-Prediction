@@ -9,7 +9,7 @@ def compute_sma_manual(prices, window):
     return sma
 
 def compute_sma(data, window=50):
-    # For plotting
+
     import matplotlib.pyplot as plt
     import os
     os.makedirs('plots', exist_ok=True)
